@@ -1,0 +1,9 @@
+title: My 2-Page Test
+author: Tunde Oyewo
+logo: logo.png # Optional: place an image here or comment this out
+execute:
+  execute_notebooks: off
+html:
+  use_repository_button: false
+  use_issues_button: false
+  home_page_in_toc: true
