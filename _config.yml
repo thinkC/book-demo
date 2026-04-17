@@ -7,3 +7,4 @@ html:
   use_repository_button: false
   use_issues_button: false
   home_page_in_toc: true
+baseurl: "/demo-book"
